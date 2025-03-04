@@ -4,7 +4,7 @@
 ### Jika belum terinstall, jalankan perintah berikut di terminal:
 
 
-`sudo apt-get update`
+_sudo apt-get update_
 `sudo apt-get install cmake`
 ### Cek apakah CMake sudah terinstal dengan menjalankan:
 
