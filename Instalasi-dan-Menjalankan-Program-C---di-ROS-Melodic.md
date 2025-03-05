@@ -74,7 +74,7 @@ Simpan dengan **CTRL+X → Y → ENTER**.
 ## 5️⃣ Edit `CMakeLists.txt`
 Buka file:
 ```bash
-nano ~/catkin_ws/src/program/CMakeLists.txt
+nano ~/catkin_ws/src/package_name/CMakeLists.txt
 ```
 Tambahkan:
 
