@@ -1,5 +1,3 @@
-# Instalasi dan Menjalankan Program C++ di ROS Melodic
-
 ## 1️⃣ Instalasi ROS Melodic
 
 ```bash
